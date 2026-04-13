@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.geometry.*?>
+<?import java.lang.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="720.0" maxWidth="450.0" minHeight="720.0" minWidth="450.0" prefHeight="720.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.todo_app.HelloController">
+   <children>
+      <Pane prefHeight="71.0" prefWidth="450.0" style="-fx-background-color: rgb(45, 160, 255);">
+         <children>
+            <Label layoutX="14.0" layoutY="17.0" text="To-Do List">
+               <font>
+                  <Font name="System Bold" size="26.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <Pane layoutY="69.0" prefHeight="81.0" prefWidth="450.0" style="-fx-background-color: white;">
+         <children>
+            <Pane layoutX="58.0" layoutY="10.0" prefHeight="62.0" prefWidth="335.0" style="-fx-background-color: rgb(45, 160, 255); -fx-background-radius: 50px;">
+               <children>
+                  <Button fx:id="viewListButton" mnemonicParsing="false" onAction="#viewListBtn" prefHeight="62.0" prefWidth="167.0" style="-fx-background-radius: 50px, 0px, 0px, 50px; -fx-border-radius: 50px, 0px, 0px, 50px; -fx-background-color: transparent;" text="View List">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="addToListButton" layoutX="168.0" mnemonicParsing="false" onAction="#addToListBtn" prefHeight="62.0" prefWidth="167.0" style="-fx-background-radius: 50px, 0px, 0px, 50px; -fx-border-radius: 50px, 0px, 0px, 50px; -fx-background-color: transparent;" text="Add To List">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                  </Button>
+               </children></Pane>
+         </children>
+      </Pane>
+      <Pane fx:id="contentPane" layoutY="149.0" prefHeight="572.0" prefWidth="450.0" style="-fx-background-color: white;" />
+   </children>
+</AnchorPane>
